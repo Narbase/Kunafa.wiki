@@ -82,7 +82,7 @@ The generated js files will be located at `{projectDir}/web`. Now, create a `ind
 To add Kunafa to your project, first you need to add it to your build.gradle file as a dependecy. Under `
     compile "org.jetbrains.kotlin:kotlin-stdlib-js:$kotlin_version"` Add the following line.
 ```groovy
-compile 'com.narbase:kunafa:0.1.3'"
+compile 'com.narbase:kunafa:0.1.3'
 ````
 Then you need to add Kunafa js file to your index.html. Add the following line to `index.html` right after `kotlin.js` but before `output.js`
 ```html
