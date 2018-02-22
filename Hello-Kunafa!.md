@@ -100,7 +100,7 @@ Now your html should look like this
 <body>
     <script type="text/javascript" src="web/kotlin.js"></script>
     <script type="text/javascript" src="web/kunafa.js"></script>
-    <script type="text/javascript" src="web/kunemo.js"></script>
+    <script type="text/javascript" src="web/output.js"></script>
 </body>
 </html>
 ```
