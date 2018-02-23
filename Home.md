@@ -1,3 +1,3 @@
 Welcome to the Kunafa wiki!
 
-Getting started guide
+* [Hello World! Getting started guide](https://github.com/Kabbura/Kunafa/wiki/Hello-Kunafa)
