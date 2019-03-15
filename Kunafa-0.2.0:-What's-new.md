@@ -4,7 +4,7 @@ Here at Narbase we use Kunafa for all of our front-end web development. Since it
 
 ## Styles
 Kunafa 0.2.0 has revamped the styles and styles sheets. As the philosophy of Kunafa is to make web development easy, and allow developers to do everything with Kotlin, kunafa now allows you to use almost all of CSS directly in Kotlin. 
-First, you can add a style to any view simply by balling the `style { }` function. For example: 
+First, you can add a style to any view simply by using the `style { }` function. For example: 
 ```kotlin
         textView {
             text = "Failed to connect to the internet"
