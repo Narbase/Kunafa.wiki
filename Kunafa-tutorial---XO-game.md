@@ -1,4 +1,6 @@
 # Kunafa tutorial
+
+# Deprecation notice: This tutorial uses Kunafa 0.1.x. Use the new updated tutorials
 Here we will dive a little deeper into kunafa to create an XO game. The end result is a game with 9 squares for the game where "X" player and "O" player turns will alternate after each play (clicking on of the empty squares). Also, we will have an auto generated buttons to keep track of the game history and can restore the game state when clicked. So let's start.
 If you don't want to follow along, you can get the final version of the code from [this repository](https://github.com/Kabbura/kunafa-game-demo)
 
